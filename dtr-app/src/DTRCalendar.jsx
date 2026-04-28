@@ -111,7 +111,7 @@ const S = {
   dot: (color) => ({ width: 6, height: 6, borderRadius: "50%", background: color }),
   daySummary: (status) => ({
     fontSize: 9, lineHeight: 1.4, marginTop: "auto",
-    color: status === "both" ? "#7a74cc" : status === "in" ? "#4d9966" : "#3a3a50",
+    color: status === "both" ? "#7a74cc" : status === "in" ? "#ff009d" : "#3a3a50",
   }),
   overlay: { position: "fixed", inset: 0, background: "rgba(0,0,0,0.7)", zIndex: 200, display: "flex", alignItems: "center", justifyContent: "center", padding: "1rem" },
   modal: { background: "#16161f", border: "1px solid #2a2a38", borderRadius: 16, width: "100%", maxWidth: 480, maxHeight: "90vh", overflowY: "auto", boxShadow: "0 24px 80px rgba(0,0,0,0.6)" },
